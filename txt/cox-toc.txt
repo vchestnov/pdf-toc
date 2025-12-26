@@ -1,0 +1,61 @@
+# page  title
+5	Contents Preface to the Second Edition
+7	Preface to the First Edition
+1	1 Introduction
+1     §1 Polynomials and Ideals
+6	    §2 Monomial Orders and Polynomial Division
+13	§3 Gröbner Bases
+19	§4 Afﬁne Varieties
+26	2 Solving Polynomial Equations
+26	§1 Solving Polynomial Systems by Elimination
+37	§2 Finite-Dimensional Algebras
+49	§3 Gröbner Basis Conversion
+56	§4 Solving Equations via Eigenvalues and Eigenvectors
+69	§5 Real Root Location and Isolation
+77	3 Resultants
+77	§1 The Resultant of Two Polynomials
+84	§2 Multipolynomial Resultants
+95	§3 Properties of Resultants
+102	§4 Computing Resultants
+114	§5 Solving Equations via Resultants
+128	§6 Solving Equations via Eigenvalues and Eigenvectors
+137	4 Computation in Local Rings
+137	§1 Local Rings
+145	§2 Multiplicities and Milnor Numbers
+158	§3 Term Orders and Division in Local Rings
+174	§4 Standard Bases in Local Rings
+180	§5 Applications of Standard Bases
+189	5 Modules
+189	§1 Modules over Rings
+207	§2 Monomial Orders and Gröbner Bases for Modules
+222	§3 Computing Syzygies
+234	§4 Modules over Local Rings
+247	6 Free Resolutions
+247	§1 Presentations and Resolutions of Modules
+258	§2 Hilbert’s Syzygy Theorem
+266	§3 Graded Resolutions
+280	§4 Hilbert Polynomials and Geometric Applications
+305	7 Polytopes, Resultants, and Equations
+305	§1 Geometry of Polytopes
+313	§2 Sparse Resultants
+322	§3 Toric Varieties
+332	§4 Minkowski Sums and Mixed Volumes
+342	§5 Bernstein’s Theorem
+357	§6 Computing Resultants and Solving Equations
+376	8 Polyhedral Regions and Polynomials
+376	§1 Integer Programming
+392	§2 Integer Programming and Combinatorics
+405	§3 Multivariate Polynomial Splines
+426	§4 The Gröbner Fan of an Ideal
+436	§5 The Gröbner Walk
+451	9 Algebraic Coding Theory
+451	§1 Finite Fields
+459	§2 Error-Correcting Codes
+468	§3 Cyclic Codes
+480	§4 Reed-Solomon Decoding Algorithms
+494	10 The Berlekamp-Massey-Sakata Decoding Algorithm
+494	§1 Codes from Order Domains
+508	§2 The Overall Structure of the BMS Algorithm
+522	§3 The Details of the BMS Algorithm
+533	References
+547	Index

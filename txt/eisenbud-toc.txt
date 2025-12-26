@@ -1,0 +1,348 @@
+# page  title
+1 +16	Introduction
+2	Advice for the Beginner
+2	Information for the Expert
+6	Prerequisites
+6	Sources
+7	Courses
+    7	A First Course 
+    8	A Second Course
+9	Acknowledgements
+11	0 Elementary Definitions
+11	0.1 Rings and Ideals
+13	0.2 Unique Factorization
+15	0.3 Modules
+19 +15	I Basic Constructions
+21 +14	1 Roots of Commutative Algebra
+21	1.1 Number Theory
+23	1.2 Algebraic Curves and Function Theory
+24	1.3 Invariant Theory
+26	1.4 The Basis Theorem
+29	1.4.1 Finite Generation of Invariants
+29	1.5 Graded Rings
+31	1.6 Algebra and Geometry: The Nullstellensatz
+37	1.7 Geometric Invariant Theory
+39	1.8 Projective Varieties
+41	1.9 Hilbert Functions and Polynomials
+44	1.10 Free Resolutions and the Syzygy Theorem
+46	1.11 Exercises
+    46	Noetherian Rings and Modules
+    47	An Analysis of Hilbert's Finiteness Argument
+    47	Some Rings of Invariants
+    49	Algebra and Geometry
+    51	Graded Rings and Projective Geometry
+    53	Hilbert Functions
+    54	Free Resolutions
+    54	Spec, max-Spec, and the Zariski Topology
+57	2 Localization
+59	2.1 Fractions
+62	2.2 Hom and Tensor
+70	2.3 The Construction of Primes
+71	2.4 Rings and Modules of Finite Length
+78	2.5 Products of Domains
+79	2.6 Exercises
+    81	Z-graded Rings and Their Localizations
+    83	Partitions of Unity
+    84	Gluing
+    85	Constructing Primes
+    85	Idempotents, Products, and Connected Components
+87	3 Associated Primes and Primary Decomposition
+89	3.1 Associated Primes
+90	3.2 Prime Avoidance
+94	3.3 Primary Decomposition
+98	3.4 Primary Decomposition and Factoriality
+99	3.5 Primary Decomposition in the Graded Case
+100	3.6 Extracting Information from Primary Decomposition
+102	3.7 Why Primary Decomposition Is Not Unique
+103	3.8 Geometric Interpretation of Primary Decomposition
+105	3.9 Symbolic Powers and Functions Vanishing to High Order
+106	3.9.1 A Determinantal Example
+108	3.10 Exercises
+    109	General Graded Primary Decomposition
+    111	Primary Decomposition of Monomial Ideals
+    111	The Question of Uniqueness
+    112	Determinantal Ideals
+    113	Total Quotients
+    113	Prime Avoidance
+117 +13	4 Integral Dependence and the Nullstellensatz
+119	4.1 The Cayley-Hamilton Theorem and Nakayama's Lemma
+125	4.2 Normal Domains and the Normalization Process
+128	4.3 Normalization in the Analytic Case
+129	4.4 Primes in an Integral Extension
+131	4.5 The Nullstellensatz
+135	4.6 Exercises
+    135	Nakayama's Lemma
+    136	Projective Modules and Locally Free Modules
+    137	Integral Closure of Ideals
+    137	Normalization
+    138	Normalization and Convexity
+    141	Nullstellensatz
+    142	Three More Proofs of the Nullstellensatz
+145	+12 5 Filtrations and the Artin-Rees Lemma
+146	5.1 Associated Graded Rings and Modules
+148	5.2 The Blowup Algebra
+150	5.3 The Krull Intersection Theorem
+151	5.4 The Tangent Cone
+151	5.5 Exercises
+155	6 Flat Families
+157	6.1 Elementary Examples
+159	6.2 Introduction to Tor
+161	6.3 Criteria for Flatness
+166	6.4 The Local Criterion for Flatness 
+170	6.5 The Rees Algebra
+171	6.6 Exercises
+    175	Flat Families of Graded Modules
+    175	Embedded First-Order Deformations
+179	7 Completions and Hensel's Lemma
+179	7.1 Examples and Definitions
+182	7.2 The Utility of Completions
+186	7.3 Lifting Idempotents
+189	7.4 Cohen Structure Theory and Coefficient Fields
+192	7.5 Basic Properties of Completion
+198	7.6 Maps from Power Series Rings
+203	7.7 Exercises
+    203	Modules Whose Completions Are Isomorphic 
+    204	The Krull Topology and Cauchy Sequences
+    205	Completions from Power Series
+    205	x Contents Coefficient Fields
+    206	Other Versions of Hensel's Lemma
+211	+11 II Dimension Theory
+213	+10 8 Introduction to Dimension Theory
+218	8.1 Axioms for Dimension
+220	8.2 Other Characterizations of Dimension
+    221	8.2.1 Affine Rings and Noether Normalization
+    222   8.2.2 Systems of Parameters and Krull's Principal Idea Theorem
+    223	8.2.3 The Degree of the Hilbert Polynomial 
+225	9 Fundamental Definitions of Dimension Theory
+227	9.1 Dimension Zero
+228	9.2 Exercises
+231	+11 10 The Principal Ideal Theorem and Systems of Parameters
+234	10.1 Systems of Parameters and Parameter Ideals
+236	10.2 Dimension of Base and Fiber
+240	10.3 Regular Local Rings
+242	10.4 Exercises
+    244	Determinantal Ideals
+    245	Hilbert Series of a Graded Module
+247	+9 11 Dimension and Codimension One
+247	11.1 Discrete Valuation Rings
+249	11.2 Normal Rings and Serre's Criterion
+253	11.3 Invertible Modules
+256	11.4 Unique Factorization of Codimension-One Ideals
+259	11.5 Divisors and Multiplicities
+261	11.6 Multiplicity of Principal Ideals
+264	11.7 Exercises
+    264	Valuation Rings
+    265	The Grothendieck Ring
+271	+8 12 Dimension and Hilbert-Samuel Polynomials
+272	12.1 Hilbert-Samuel Functions
+275	12.2 Exercises
+    276	Analytic Spread and the Fiber of a Blowup 
+    276	Multiplicities
+    280	Hilbert Series
+    11	Contents
+281	13 The Dimension of Affine Rings
+281	13.1 Noether Normalization
+292	13.2 The Nullstellensatz
+292	13.3 Finiteness of the Integral Closure
+296	13.4 Exercises
+    296	Quotients by Finite Groups
+    297	Primes in Polynomial Rings
+    297	Dimension in the Graded Case
+    298	Noether Normalization in the Complete Case
+    299	Products and Reduction to the Diagonal 
+    301	Equational Characterization of Systems of Parameters
+303	+7 14 Elimination Theory, Generic Freeness, and the Dimension of Fibers
+303	14.1 Elimination Theory
+307	14.2 Generic Freeness
+308	14.3 The Dimension of Fibers
+314	14.4 Exercises
+    314	Elimination Theory
+317	+6 15 Groebner Bases
+318	Constructive Module Theory
+318	Elimination Theory
+319	15.1 Monomials and Terms
+320	15.1.1 Hilbert Function and Polynomial
+322	15.1.2 Syzygies of Monomial Submodules
+323	15.2 MonomialOrders
+330	15.3 The Division Algorithm
+331	15.4 Groebner Bases
+334	15.5 Syzygies
+337	15.6 History of Groebner Bases 
+338	15.7 A Property of Reverse Lexicographic Order
+342	15.8 Groebner Bases and Flat Families
+348	15.9 Generic Initial Ideals
+349	15.9.1 Existence of the Generic Initial Ideal
+351	15.9.2 The Generic Initial Ideal is Borel-Fixed
+352	15.9.3 The Nature of Borel-Fixed Ideals
+355	15.10 Applications
+355	15.10.1 Ideal Membership
+355	15.10.2 Hilbert Function and Polynomial
+356	15.10.3 Associated Graded Ring
+357	15.10.4 Elimination
+359	15.10.5 Projective Closure and Ideal at Infinity
+360	15.10.6 Saturation
+360	xii Contents 15.10.7 Lifting Homomorphisms
+361	15.10.8 Syzygies and Constructive Module Theory
+363	15.10.9 What's Left?
+365	15.11 Exercises
+375	15.12 Appendix: Some Computer Algebra Projects
+    376	Project 1 Zero-Dimensional Gorenstein Ideals
+    377	Project 2 Factoring Out a General Element from an 8th Syzygy
+    377	Project 3 Resolutions over Hypersurfaces
+    378	Project 4 Rational Curves of Degree r + 1 in pr
+    378	Project 5 Regularity of Rational Curves
+    379	Project 6 Some Monomial Curve Singularities
+    379	Project 7 Some Interesting Prime Ideals
+383	+5 16 Modules of Differentials
+387	16.1 Computation of Differentials
+388	16.2 Differentials and the Cotangent Bundle
+391	16.3 Colimits and Localization
+396	16.4 Tangent Vector Fields and Infinitesimal Morphisms
+397	16.5 Differentials and Field Extensions
+401	16.6 Jacobian Criterion for Regularity
+404	16.7 Smoothness and Generic Smoothness
+407	16.8 Appendix: Another Construction of Kahler Differentials
+409	16.9 Exercises
+417	+4 III Homological Methods
+419	+3 17 Regular Sequences and the Koszul Complex
+420	17.1 Koszul Complexes of Lengths 1 and 2
+423	17.2 Koszul Complexes in General
+427	17.3 Building the Koszul Complex from Parts
+432	17.4 Duality and Homotopies
+435	17.5 The Koszul Complex and the Cotangent Bundle of Projective Space
+437	17.6 Exercises
+    439	Free Resolutions of Monomial Ideals
+    440	Conormal Sequence of a Complete Intersection 
+    440	Regular Sequences Are Like Sequences of Variables
+    441	Blowup Algebra and Normal Cone of a Regular Sequence
+    442	Geometric Contexts of the Koszul Complex
+447	18 Depth, Codimension, and Cohen-Macaulay Rings
+447	18.1 Depth
+449	18.1.1 Depth and the Vanishing of Ext
+451	18.2 Cohen-Macaulay Rings
+457	18.3 Proving Primeness with Serre's Criterion
+460	18.4 Flatness and Depth
+462	18.5 Some Examples
+465	18.6 Exercises
+469	19 Homological Theory of Regular Local Rings
+469	19.1 Projective Dimension and Minimal Resolutions
+474	19.2 Global Dimension and the Syzygy Theorem
+475	19.3 Depth and Projective Dimension: The Auslander-Buchsbaum Formula
+480	19.4 Stably Free Modules and Factoriality of Regular Local Rings
+483	19.5 Exercises
+    484	Regular Rings
+    484	Modules over a Dedekind Domain
+    485	The Auslander-Buchsbaum Formula
+    485	Projective Dimension and Cohen-Macaulay Rings
+    485	Hilbert Function and Grothendieck Group
+    487	The Chern Polynomial
+489	20 Free Resolutions and Fitting Invariants
+490	20.1 The Uniqueness of Free Resolutions
+492	20.2 Fitting Ideals
+496	20.3 What Makes a Complex Exact?
+501	20.4 The Hilbert-Burch Theorem
+503	20.4.1 Cubic Surfaces and Sextuples of Points in the Plane
+504	20.5 Castelnuovo-Mumford Regularity
+508	20.5.1 Regularity and Hyperplane Sections
+509	20.5.2 Regularity of Generic Initial Ideals
+509	20.5.3 Historical Notes on Regularity
+510	20.6 Exercises
+    510	Fitting Ideals and the Structure of Modules
+    513	Projectives of Constant Rank
+    516	Castelnuovo-Mumford Regularity
+519	+2 21 Duality, Canonical Modules, and Gorenstein Rings
+520	21.1 Duality for Modules of Finite Length
+525	21.2 Zero-Dimensional Gorenstein Rings
+528	21.3 Canonical Modules and Gorenstein Rings in Higher Dimension
+529	xiv Contents 21.4 Maximal Cohen-Macaulay Modules
+530	21.5 Modules of Finite Injective Dimension
+534	21.6 Uniqueness and (Often) Existence
+536	21.7 Localization and Completion of the Canonical Module
+537	21.8 Complete Intersections and Other Gorenstein Rings
+538	21.9 Duality for Maximal Cohen-Macaulay Modules
+539	21.10 Linkage
+545	21.11 Duality in the Graded Case
+546	21.12 Exercises
+    546	The Zero-Dimensional Case and Duality
+    548	Higher Dimension
+    551	The Canonical Module as Ideal
+    552	Linkage and the Cayley-Bacharach Theorem
+555	Appendix 1 Field Theory
+555	A1.1 Transcendence Degree
+557	A1.2 Separability
+559	A1.3 p-Bases
+562	A1.3.1 Exercises
+565	+1 Appendix 2 Multilinear Algebra
+565	A2.1 Introduction
+567	A2.2 Tensor Products
+569	A2.3 Symmetric and Exterior Algebras
+572	A2.3.1 Bases
+574	A2.3.2 Exercises
+575	A2.4 Coalgebra Structures and Divided Powers
+582	A2.4.1 S(M)* and S(M) as Modules over One Another
+584	A2.5 Schur Functors
+587	A2.5.1 Exercises
+589	A2.6 Complexes Constructed by Multilinear Algebra
+591	A2.6.1 Strands of the Koszul Complex
+603	A2.6.2 Exercises
+611	+0 Appendix 3 Homological Algebra
+611	A3.1 Introduction
+614	Part I: Resolutions and Derived Functors 
+615	A3.2 Free and Projective Modules
+617	A3.3 Free and Projective Resolutions
+618	A3.4 Injective Modules and Resolutions 
+623	A3.4.1 Exercises
+    623	Injective Envelopes
+    623	Injective Modules over Noetherian Rings
+626	A3.5 Basic Constructions with Complexes
+626	A3.5.1 Notation and Definitions
+15	Contents
+627	A3.6 Maps and Homotopies of Complexes
+631	A3.7 Exact Sequences of Complexes
+632	A3.7.1 Exercises
+632	A3.8 The Long Exact Sequence in Homology 
+634	A3.8.1 Exercises
+    634	Diagrams and Syzygies
+636	A3.9 Derived Functors
+639	A3.9.1 Exercise on Derived Functors
+639	A3.1O Tor
+639	A3.1O.1 Exercises: Tor
+642	A3.11 Ext
+645	A3.11.1 Exercises: Ext
+649	A3.11.2 Local Cohomology
+650	Part II: From Mapping Cones to Spectral Sequences
+650	A3.12 The Mapping Cone and Double Complexes
+654	A3.12.1 Exercises: Mapping Cones and Double Complexes
+656	A3.13 Spectral Sequences
+657	A3.13.1 Mapping Cones Revisited
+658	A3.13.2 Exact Couples
+661	A3.13.3 Filtered Differential Modules and Complexes
+665	A3.13.4 The Spectral Sequence of a Double Complex
+670	A3.13.5 Exact Sequence of Terms of Low Degree
+671	A3.13.6 Exercises on Spectral Sequences
+677	A3.14 Derived Categories
+678	A3.14.1 Step One: The Homotopy Category of Complexes
+679	A3.14.2 Step Two: The Derived Category
+682	A3.14.3 Exercises on the Derived Category
+683	Appendix 4 A Sketch of Local Cohomology
+684	A4.1 Local Cohomology and Global Cohomology
+686	A4.2 Local Duality
+686	A4.3 Depth and Dimension
+689	-1 Appendix 5 Category Theory
+689	A5.1 Categories, Functors, and Natural Transformations
+691	A5.2 Adjoint Functors
+692	A5.2.1 Uniqueness
+692	A5.2.2 Some Examples
+693	A5.2.3 Another Characterization of Adjoints
+694	A5.2.4 Adjoints and Limits
+695	A5.3 Representable Functors and Yoneda's Lemma
+697	-2 Appendix 6 Limits and Colimits
+700	A6.1 Colimits in the Category of Modules
+702	A6.2 Flat Modules as Colimits of Free Modules
+704	A6.3 Colimits in the Category of Commutative Algebras
+707	A6.4 Exercises
+709	Appendix 7 Where Next?
+^711	Hints and Solutions for Selected Exercises
+^745	References
+^763	Index of Notation
+^767	-3 Index
